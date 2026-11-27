@@ -1,0 +1,51 @@
+{
+    "name": "cripcha/cripcha-php",
+    "description": "Server side check of Cripcha tokens: the privacy-first, cookie-free captcha hosted in the EU",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "captcha",
+        "cripcha",
+        "anti-spam",
+        "gdpr",
+        "proof-of-work"
+    ],
+    "homepage": "https://cripcha.crispy-medias.fr",
+    "authors": [
+        {
+            "name": "Crispy Medias",
+            "email": "contact@crispy-medias.fr",
+            "homepage": "https://crispy-medias.fr"
+        }
+    ],
+    "support": {
+        "email": "contact@crispy-medias.fr",
+        "docs": "https://cripcha.crispy-medias.fr",
+        "issues": "https://github.com/cripcha/cripcha-php/issues"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0",
+        "psr/http-client": "^1.0",
+        "psr/http-factory": "^1.0"
+    },
+    "suggest": {
+        "ext-curl": "Used to call the API when available (otherwise PHP streams)",
+        "psr/http-client": "To use the PSR-18 HTTP client of your project (Psr18Transport)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Cripcha\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Cripcha\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
